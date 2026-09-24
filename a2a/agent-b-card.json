@@ -1,0 +1,19 @@
+{
+    "name": "sum-agent-b",
+    "version": "0.1.0",
+    "endpoint": "http://localhost:8080/rpc",
+    "capabilities": [
+      {
+        "kind": "sum_numbers",
+        "input_schema": {
+          "type": "object",
+          "properties": {
+            "a": { "type": "number" },
+            "b": { "type": "number" }
+          },
+          "required": ["a", "b"]
+        }
+      }
+    ]
+  }
+  
